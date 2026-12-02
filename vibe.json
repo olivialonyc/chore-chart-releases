@@ -1,0 +1,17 @@
+{
+  "name": "Chore Chart",
+  "slug": "chore-chart",
+  "version": "1.0.0",
+  "category": "lifestyle",
+  "price": "0.99",
+  "description": "Kid-friendly chore board with daily tasks & quests, star rewards, and a reward shop for trading stars for real-life prizes. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "chore-chart.apk",
+  "payoutWallet": "0x71C8F7e8A5B9E881D23f03b544b61B1B898e4e89",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png"
+  ],
+  "ownerEmailSha256": "d557aef2f692d5b1f3637af8dc75488b083a16cbd4eaf90be55864f1ec3f21bc"
+}
